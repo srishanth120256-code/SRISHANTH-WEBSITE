@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Resume | Education</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <h2>Explore</h2>
+      <button class="close-btn" id="closeSidebar" aria-label="Close Sidebar">&times;</button>
+    </div>
+    <div class="sidebar-search">
+      <input type="text" id="sidebarSearch" placeholder="Search sections..." />
+    </div>
+    <nav class="sidebar-links" id="sidebarLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="education.html" class="active">Education</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <header class="top-header">
+    <div class="top-left">
+      <button class="icon-btn" id="openSidebar" aria-label="Open Sidebar">
+        <span class="menu-icon">&#9776;</span>
+        <span class="search-icon">&#9906;</span>
+      </button>
+    </div>
+    <div class="brand">HI! I Am Srishanth</div>
+  </header>
+
+  <nav class="nav-bar" id="mainNav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="experience.html">Experience</a>
+    <a href="education.html" class="active">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="resume-container page-shell">
+    <section class="resume-section page-only">
+      <div class="section-heading">
+        <span>03</span>
+        <h2>Education</h2>
+      </div>
+      <div class="cards-grid education-grid">
+        <div class="resume-card">
+          <h3>B.Tech in Computer Science</h3>
+          <p>INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SRICITY</p>
+          <p>CGPA : 7.74</p>
+          <span>2024 - NOW </span>
+        </div>
+        <div class="resume-card">
+          <h3>INTERMEDIATE EDUCATION - TELANGANA BOARD</h3>
+          <p>SRICHAITANYA JUNIOR COLLEGE ,MADHAPUR ,HYDERABAD.</p>
+          <p>SCORE : 95.9%</p>
+          <p> jee mains score : 97.13 percentile</p>
+          <span>2022-2024</span>
+        </div>
+        <div class="resume-card">
+          <h3>10TH CLASS (SSC) - TELANGANA BOARD</h3>
+          <p>Dr.KKR GOWTHAM SCHOOL , Kushaiguda , Hyderabad</p>
+          <p>SCORE : 10 GPA</p>
+          <span>2021-2022</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
